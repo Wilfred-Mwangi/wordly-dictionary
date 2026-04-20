@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: white;
+    color: black;
+}
+
+.main {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #999;
+    border-radius: 8px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#wordInput {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #aaa;
+}
+
+button {
+    padding: 8px 16px;
+    background: #0066cc;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #004d99;
+}
+
+.word-title {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.phonetic {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.play-btn {
+    background: #28a745;
+    margin-bottom: 15px;
+}
+
+.part-of-speech {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-top: 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.definition {
+    background: #f4f4f4;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.example {
+    font-style: italic;
+    margin-top: 8px;
+    color: #555;
+}
+
+.synonyms {
+    margin: 10px 0;
+}
+
+.synonym-tag {
+    display: inline-block;
+    background: #0066cc;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    margin: 3px;
+    cursor: pointer;
+}
+
+.source-link {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+.error-message {
+    background: #ffdddd;
+    color: #cc0000;
+    padding: 10px;
+}
+
+.loading {
+    text-align: center;
+    padding: 20px;
+}
